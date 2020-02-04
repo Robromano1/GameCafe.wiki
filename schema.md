@@ -1,5 +1,5 @@
 # Database schema
-
+[Users](https://github.com/Robromano1/Fullstack_Project_Discord/wiki/schema)
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
