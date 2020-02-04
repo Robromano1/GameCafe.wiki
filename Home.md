@@ -1,5 +1,6 @@
 ### Welcome to Discord
 
 # Discord design documents
+[Discord live](https://discordapp.com/)
 * [Schema](https://github.com/Robromano1/Fullstack_Project_Discord/wiki/schema)
 
