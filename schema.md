@@ -11,8 +11,18 @@
 | updated_at      | datetime  | not null                  |
 
 ## Server
-| id         | integer  | not null, primary key          |
-|------------|----------|--------------------------------|
-| user_id    | integer  | not null, indexed, foreign key |
-| created_at | datetime | not null                       |
-| updated_at | datetime | not null                       |
+| id          | integer  | not null, primary key          |
+|-------------|----------|--------------------------------|
+| server_name | string   | not null, indexed              |
+| user_id     | integer  | not null, indexed, foreign key |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
+
+## Channels
+| id           | integer  | not null, primary key          |
+|--------------|----------|--------------------------------|
+| channel_name | string   | not null, indexed              |
+| chat         | string   |                                |
+| server_id    | integer  | not null, indexed, foreign key |
+| created_at   | datetime | not null                       |
+| updated_at   | datetime | not null                       |
