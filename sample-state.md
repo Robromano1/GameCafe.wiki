@@ -4,14 +4,14 @@
     users: {
       1: {
         id: 1,
-        username: "John Smith",
+        username: "James_Bond",
         image_url: "/images/user_img.png",
         previousServer: 1,
         servers: [1]
       },
      2: {
         id: 2,
-        username: "Rick Roll",
+        username: "Rick_Roll",
         image_url: "/images/user2_img.png",
         previousServer: 2,
         servers: [2]
