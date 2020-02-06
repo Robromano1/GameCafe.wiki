@@ -4,3 +4,30 @@ Components are organized as follows:
     * Navbar
     * Main Component
     * Footer
+
+The following routes, defined in App, will render components between NavBar and Footer.
+* /
+  * splash
+* /login
+  * sessionForm
+* register
+  * sessionForm
+* /servers
+  * serverIndex
+    * channelIndex
+* /users/:userId
+  * HomeComponent
+  * serverIndex
+* /servers/new
+  * ServerForm
+* /servers/:serverId
+  * ServerShow
+* /server/:serverId/edit
+  * ServerForm
+* /channels
+  * /channelIndex
+* /channels/new
+  * ChannelForm
+* /channels/:channelId/edit
+  * ChannelForm
+
