@@ -20,6 +20,10 @@
 * PATCH - /api/servers/:id - Update a server
 
 ## Messages
+* GET - /api/messages - Shows all messages
+* GET - /api/messages/:id - Shows a specific message
+* POST - /api/messages - Creates a message
+* PATCH - /api/messages/:id - Edit/update a specific message
 
 
 
