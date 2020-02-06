@@ -2,6 +2,7 @@ Components are organized as follows:
 * Root
   * App
     * Navbar
+    * Direct Messages
     * Main Component
     * Footer
 
@@ -30,4 +31,6 @@ The following routes, defined in App, will render components between NavBar and 
   * ChannelForm
 * /channels/:channelId/edit
   * ChannelForm
+* /servers/:serverId/channels/:channelId
+  * ChannelShow
 
