@@ -13,12 +13,14 @@
 * DELETE /api/session - log out
 
 ## Servers
-* GET
-* GET
-* POST
-* DELETE
-* PATCH
+* GET /api/servers - All servers of the user
+* GET /api/servers/:id - Shows a specific server the user is currently in
+* POST /api/servers - Create a server
+* DELETE - /api/servers/:id - Delete a specific server
+* PATCH - /api/servers/:id - Update a server
 
 ## Messages
+
+
 
 
