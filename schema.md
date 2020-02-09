@@ -45,6 +45,8 @@
 | updated_at | datetime | not null                       |
 
 ## Server_users
+| id         | Integer  | not null                       |
+|------------|----------|--------------------------------|
 | server_id  | Integer  | not null, indexed, foreign key |
 | user_id    | integer  | not null, indexed, foreign key |
 | created_at | datetime | not null                       |
