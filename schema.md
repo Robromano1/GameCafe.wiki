@@ -12,7 +12,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## Server
+## Servers
 | id          | integer  | not null, primary key          |
 |-------------|----------|--------------------------------|
 | server_name | string   | not null, indexed              |
