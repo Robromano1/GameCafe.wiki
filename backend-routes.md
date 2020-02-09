@@ -3,7 +3,7 @@
 * GET / StaticPagesController#root
 
 ## API Endpoints
-### users
+### Users
 * GET /api/users - Shows all users
 * GET /api/users/:id - Shows a specific user
 * POST /api/users - sign up
