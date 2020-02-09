@@ -26,10 +26,10 @@ The following routes, defined in App, will render components between NavBar and 
 * /server/:serverId/edit
   * ServerForm
 * /channels
-  * /channelIndex
-* /channels/new
+  * /servers/:serverId/channelIndex
+* /servers/:serverId/channels/new
   * ChannelForm
-* /channels/:channelId/edit
+* /servers/:serverId/channels/:channelId/edit
   * ChannelForm
 * /servers/:serverId/channels/:channelId
   * ChannelShow
