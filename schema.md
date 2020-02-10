@@ -20,6 +20,7 @@
 | name        | string   | not null                       |
 | description | string   | not null                       |
 | server_image| string   | not null                       |
+| private     | boolean  | not null                       |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
 
