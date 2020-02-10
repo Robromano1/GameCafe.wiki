@@ -1,6 +1,6 @@
 ### Welcome to Coffee Talk
 
-# Discord design documents
+# Coffee Talk design documents
 [Discord live](https://discordapp.com/)
 * [Schema](https://github.com/Robromano1/Fullstack_Project_Discord/wiki/schema)
 * [MVP List](https://github.com/Robromano1/Fullstack_Project_Discord/wiki/mvp-list)
