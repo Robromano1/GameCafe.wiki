@@ -17,7 +17,6 @@
 |-------------|----------|--------------------------------|
 | server_name | string   | not null, indexed              |
 | admin_id    | integer  | not null, indexed, foreign key |
-| name        | string   | not null                       |
 | description | string   | not null                       |
 | server_image| string   | not null                       |
 | private     | boolean  | not null                       |
@@ -28,7 +27,7 @@
 | id           | integer  | not null, primary key          |
 |--------------|----------|--------------------------------|
 | server_id    | integer  | not null, indexed, foreign key |
-| name         | string   | not null                       |
+| channel_name         | string   | not null                       |
 | description  | string   | not null                       |
 | created_at   | datetime | not null                       |
 | updated_at   | datetime | not null                       |
