@@ -1,4 +1,4 @@
-### Welcome to Discord
+### Welcome to Coffee Talk
 
 # Discord design documents
 [Discord live](https://discordapp.com/)
