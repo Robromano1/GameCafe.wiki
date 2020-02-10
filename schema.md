@@ -27,7 +27,6 @@
 ## Channels
 | id           | integer  | not null, primary key          |
 |--------------|----------|--------------------------------|
-| chat         | string   |                                |
 | server_id    | integer  | not null, indexed, foreign key |
 | name         | string   | not null                       |
 | description  | string   | not null                       |
