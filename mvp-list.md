@@ -1,5 +1,5 @@
 # MVP List
-Coffee Talk is an application and digital distribution platform designed for video gaming communities, and coffee lovers, that specializes in text, image, video and audio communication between users in a chat channel. 
+GameCafe is an application and digital distribution platform designed for video gaming communities, and coffee lovers, that specializes in text, image, video and audio communication between users in a chat channel. 
 
 ### 1. Hosting on Heroku
 
